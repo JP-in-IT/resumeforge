@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+output/
+.venv/
+.DS_Store
+*.egg-info/
+
+# Private profile with real contact details
+data/profile.local.yaml

@@ -1,0 +1,16 @@
+Tier 1 SOC Analyst (sample posting)
+
+About the role:
+Join our 24/7 security operations center. You will triage alerts in our SIEM,
+investigate suspicious activity, and escalate confirmed incidents.
+
+Requirements:
+- CompTIA Security+ or other DoD 8570 IAT Level II certification
+- Familiarity with MITRE ATT&CK and the Cyber Kill Chain
+- Ability to follow documented procedures and write clear incident reports
+- Willing to work rotating shifts, including nights and weekends
+
+Preferred:
+- Experience with Splunk or another SIEM
+- Python scripting for automation
+- Exposure to EDR tools such as CrowdStrike

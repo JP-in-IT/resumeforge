@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "resumeforge"
+version = "0.1.0"
+description = "Tailor a one-page resume to a job posting from a tagged, truthful profile."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Jonathan Pineset" }]
+dependencies = ["python-docx>=1.1", "PyYAML>=6.0"]
+optional-dependencies = { pdf = ["pypdf>=4.0"] }
+
+[project.scripts]
+resumeforge = "resumeforge.cli:main"
+
+[tool.setuptools]
+packages = ["resumeforge"]

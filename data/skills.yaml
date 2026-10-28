@@ -1,0 +1,51 @@
+# Skill vocabulary. Each skill has a canonical tag and the phrases that
+# job descriptions use for it. Matching is case-insensitive on word
+# boundaries. Add phrases here when a posting words something new.
+
+skills:
+  # --- Security operations -------------------------------------------------
+  soc:            ["soc", "security operations center", "security operations"]
+  siem:           ["siem", "splunk", "sentinel", "qradar", "wazuh", "elastic"]
+  splunk:         ["splunk", "spl"]
+  incident-response: ["incident response", "incident handling", "respond to incidents", "ir plan", "escalate", "escalation", "escalating"]
+  triage:         ["triage", "alert", "alerts", "investigate alerts"]
+  threat-hunting: ["threat hunting", "threat hunt", "hunting"]
+  mitre:          ["mitre", "att&ck", "attack framework", "kill chain"]
+  log-analysis:   ["log analysis", "log files", "logs", "log review"]
+  edr:            ["edr", "endpoint detection", "crowdstrike", "defender for endpoint", "carbon black"]
+  vulnerability-management: ["vulnerability", "vulnerabilities", "nessus", "qualys", "vulnerability scanning", "vulnerability management"]
+  network-security: ["tcp/ip", "network security", "firewall", "ids", "ips", "packet", "wireshark", "network traffic"]
+  documentation:  ["documentation", "document", "reports", "reporting", "written investigations", "incident reports", "write-up"]
+  procedures:     ["sop", "sops", "standard operating procedures", "procedures", "playbook", "runbook", "documented procedures"]
+  shift-work:     ["24/7", "shift", "shifts", "night shift", "weekends", "holidays", "on-call", "rotating"]
+
+  # --- Compliance / clearance ---------------------------------------------
+  security-plus:  ["security+", "security plus", "sec+", "comptia security"]
+  iat-level-2:    ["8570", "8140", "iat level ii", "iat ii", "iat-2"]
+  cysa:           ["cysa+", "cysa", "cybersecurity analyst+"]
+  risk:           ["risk assessment", "risk management", "risk", "controls", "governance", "compliance", "audit", "nist", "rmf"]
+  clearance:      ["clearance", "secret", "public trust", "background investigation"]
+  federal:        ["federal", "government", "dod", "dhs", "fema", "agency"]
+
+  # --- IT / engineering ---------------------------------------------------
+  python:         ["python", "scripting", "scripts", "automation"]
+  linux:          ["linux", "ubuntu", "bash", "command line", "unix"]
+  windows:        ["windows", "active directory", "microsoft 365", "office 365"]
+  git:            ["git", "github", "version control", "ci/cd", "github actions"]
+  testing:        ["unit test", "unit tests", "testing", "test automation", "qa"]
+  programming:    ["c++", "java", "object-oriented", "oop", "data structures", "algorithms", "software development", "programming"]
+  hardware:       ["hardware", "server", "servers", "rack", "racks", "cabling", "fiber", "pc components", "troubleshoot"]
+  sql:            ["sql", "mysql", "postgresql", "postgres", "sql server", "relational database", "relational databases", "database", "databases", "queries"]
+  microsoft-office: ["microsoft office", "excel", "word", "outlook", "ms office"]
+
+  # --- Facilities / physical security -------------------------------------
+  facilities:     ["bms", "building management", "ups", "pdu", "hvac", "preventative maintenance", "preventive maintenance", "critical facility", "mechanical", "electrical", "meter readings"]
+  inspections:    ["walkthrough", "walkthroughs", "inspection", "inspections", "site checks", "rounds"]
+  access-control: ["access control", "badging", "credential", "identity verification", "physical access"]
+  physical-security: ["physical security", "security officer", "loss prevention", "asset protection", "patrol", "cctv", "surveillance", "alarm"]
+  leadership:     ["supervise", "supervisor", "supervision", "lead", "leader", "leadership", "manage", "manager", "director", "mentor", "train", "training"]
+  investigations: ["investigation", "investigations", "investigate", "investigator", "interview", "evidence", "forensic"]
+  emergency:      ["emergency", "crisis", "evacuation", "disaster"]
+  first-aid-cert: ["cpr", "first aid", "aed"]
+  client-service: ["client", "customer", "guest", "hospitality", "vip", "stakeholder"]
+  vendor-management: ["vendor", "vendors", "subcontractor", "contractor", "service agreement", "master service agreement"]

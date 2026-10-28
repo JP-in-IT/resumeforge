@@ -1,0 +1,195 @@
+# Jonathan's master profile. Every line here must be TRUE.
+# The tool only selects and orders these bullets; it never writes new claims.
+#
+# tags     -> skill tags from skills.yaml this bullet proves
+# priority -> 1 (always strong) to 3 (filler); lower wins ties
+# tracks   -> optional: limit a bullet to certain tracks
+
+contact:
+  name: Jonathan Pineset
+  location: Houston (Cypress), TX
+  phone: (555) 555-0100   # real value lives in profile.local.yaml (gitignored)
+  email: your.email@example.com
+  linkedin: linkedin.com/in/jonathan-pineset
+  github: github.com/JP-in-IT
+
+tracks:
+  soc:
+    headline: "Security Operations  |  Threat Detection  |  Incident Response"
+    summary: >-
+      Security+ certified analyst candidate with 10+ years in shift-based security operations: monitoring,
+      triaging incidents, following escalation procedures, and writing clear incident reports for clients
+      and law enforcement. Built a Python detection tool that analyzes server logs and maps findings to
+      MITRE ATT&CK. Completing a B.S. in Computer Science (Information Security, 3.79 GPA) and studying for CySA+.
+    section_order: [skills, projects, experience, education]
+  swe:
+    headline: "Software Engineering  |  Python  |  Secure Development"
+    summary: >-
+      Computer Science senior (Information Security concentration, 3.79 GPA, May 2027) who builds tested,
+      security-minded software in Python, C++, and Java. Brings 10+ years of professional reliability,
+      clear documentation, and procedure-driven work from a career in security operations.
+    section_order: [skills, projects, education, experience]
+  data-center:
+    headline: "Critical Facility Operations  |  Alarm Response & Inspections  |  Procedure-Driven Support"
+    summary: >-
+      Dependable operations professional with 10+ years protecting critical, high-value facilities on day,
+      night, weekend, and holiday shifts. Experienced in walkthroughs, alarm response, following procedures
+      exactly, holding vendors to service requirements, and keeping detailed records. Computer Science
+      student (3.79 GPA) and CompTIA Security+ holder who learns technical systems quickly.
+    section_order: [skills, experience, projects, education]
+  security-management:
+    headline: "Security & Loss Prevention Leadership  |  Emergency Response  |  Investigations"
+    summary: >-
+      Security leader with 10+ years protecting people, property, and high-value assets across luxury
+      retail, major events including NFL operations at Super Bowl LI, schools, and federal disaster-response
+      operations. Former Captain who led officer teams, wrote SOPs and emergency procedures, trained staff,
+      and served as primary contact for clients and law enforcement. Licensed Texas Private Investigator.
+    section_order: [skills, experience, education]
+  grc:
+    headline: "Cybersecurity  |  Risk & Compliance  |  Investigations"
+    summary: >-
+      Computer Science student (Information Security concentration, 3.79 GPA) with 10+ years in security
+      operations, compliance-driven site protection, and licensed investigations. Experienced in assessing
+      risk, enforcing access controls, writing policy and SOPs, and documenting incidents for clients,
+      management, and federal programs. CompTIA Security+ certified.
+    section_order: [skills, experience, projects, education]
+
+certifications:
+  - text: "CompTIA Security+ (SY0-701), active, meets DoD 8140/8570 IAT Level II"
+    tags: [security-plus, iat-level-2]
+  - text: "CompTIA CySA+ (CS0-003), in progress"
+    tags: [cysa]
+  - text: "Texas DPS Private Investigator License"
+    tags: [investigations]
+    tracks: [security-management, grc]
+  - text: "Texas DPS Commissioned Security Officer (Level III)"
+    tags: [physical-security]
+    tracks: [security-management, data-center, grc]
+
+skill_lines:
+  - label: Security Operations
+    text: "Alert triage, incident escalation, MITRE ATT&CK, Cyber Kill Chain, log analysis, written investigations, documented response procedures"
+    tags: [triage, incident-response, mitre, log-analysis, documentation, procedures, soc]
+  - label: Tools & Technical
+    text: "Python, SQL, Linux (Ubuntu), Nessus vulnerability scanning, SIEM concepts (Wazuh lab), regex, Git/GitHub, GitHub Actions"
+    tags: [python, sql, linux, vulnerability-management, siem, git]
+  - label: Programming
+    text: "Python, C++, Java, SQL, object-oriented design, data structures, unit testing, UML and system design"
+    tags: [programming, python, testing, sql]
+  - label: Facility Operations
+    text: "Site inspections and walkthroughs, alarm monitoring and response, emergency procedures, shift handoffs, Microsoft Office"
+    tags: [inspections, physical-security, emergency, shift-work, microsoft-office]
+  - label: Leadership
+    text: "Team supervision, scheduling, officer training, SOP and post order writing, client and vendor oversight"
+    tags: [leadership, procedures, vendor-management, client-service]
+  - label: Risk & Governance
+    text: "Risk assessment, security controls, access control, policy and SOP development, audit-ready records"
+    tags: [risk, access-control, procedures, documentation]
+  - label: Investigations
+    text: "Loss and incident investigations, interviewing, evidence documentation, law enforcement liaison"
+    tags: [investigations, documentation]
+
+experience:
+  - title: Security Specialist
+    org: Security Industry Specialists (SIS)
+    dates: "Nov 2016 – Present"
+    bullets:
+      - text: "Protect high-value luxury retail sites (Chanel, Hermès; previously Apple), monitoring for theft and safety threats and escalating incidents per client procedures"
+        tags: [physical-security, triage, incident-response, procedures, client-service]
+        priority: 1
+      - text: "Write clear, accurate incident reports for management and law enforcement documenting timeline, evidence, and actions taken"
+        tags: [documentation, investigations, incident-response]
+        priority: 1
+      - text: "Work extended shifts including nights, weekends, and holidays, providing clean shift handoffs"
+        tags: [shift-work, procedures]
+        priority: 2
+      - text: "Selected for NFL office security at the Marriott during Super Bowl LI (2017); recognized with an official NFL pin and a challenge coin from the SIS owner"
+        tags: [physical-security, client-service, emergency]
+        priority: 1
+      - text: "Deliver discreet, guest-first service to VIP clients while enforcing security policy consistently"
+        tags: [client-service, physical-security]
+        priority: 2
+      - text: "Control access to high-value areas and conduct routine walkthroughs and checks on every shift"
+        tags: [access-control, inspections, physical-security]
+        priority: 2
+
+  - title: Captain (promoted)
+    org: Eagle Eyes Security Agency
+    dates: "Mar 2018 – Mar 2023"
+    bullets:
+      - text: "Wrote standard operating procedures, post orders, and emergency procedures defining how officers detect, triage, and escalate incidents"
+        tags: [procedures, incident-response, triage, emergency, documentation]
+        priority: 1
+      - text: "Led and trained officer teams across multiple client sites and events, including a K-12 magnet school"
+        tags: [leadership, physical-security]
+        priority: 1
+      - text: "Held officers and subcontracted staff to client service requirements, reporting gaps to management and clients"
+        tags: [vendor-management, leadership, client-service]
+        priority: 2
+      - text: "Served as main point of contact for clients, translating their needs into coverage plans and post orders"
+        tags: [client-service, risk, procedures]
+        priority: 2
+
+  - title: Emergency Response Security Officer (FEMA/DHS Contract)
+    org: IPSC / American Eagle Protective Services
+    dates: "2017 – 2019"
+    bullets:
+      - text: "Protected FEMA disaster-response operations after Hurricane Harvey under federal security and access-control requirements"
+        tags: [federal, emergency, access-control, physical-security]
+        priority: 1
+      - text: "Held a federal PIV credential and enforced identity verification at the final FEMA office in Harris County"
+        tags: [federal, access-control, clearance]
+        priority: 2
+
+  - title: Owner & Licensed Private Investigator
+    org: Alexandria Investigations LLC
+    dates: "2023 – 2024"
+    tracks: [security-management, grc]
+    bullets:
+      - text: "Founded a state-licensed investigations firm; managed licensing, regulatory compliance, and client confidentiality"
+        tags: [investigations, risk, client-service]
+        priority: 1
+
+projects:
+  - title: "LogLens: Security Log Analyzer"
+    meta: "Python  •  github.com/JP-in-IT/loglens"
+    dates: "2026"
+    bullets:
+      - text: "Built a command-line tool that parses SSH and web server logs and flags brute force, account discovery, compromised logins, and web attacks, mapping each to MITRE ATT&CK"
+        tags: [python, log-analysis, mitre, siem, triage, linux]
+        priority: 1
+      - text: "Hardened it against hostile input (IP spoofing, regex denial-of-service, terminal injection); 39 unit tests run on every push via GitHub Actions"
+        tags: [python, testing, git, vulnerability-management]
+        priority: 1
+  - title: "ResumeForge: Job-Matching Resume Builder"
+    meta: "Python  •  github.com/JP-in-IT/resumeforge"
+    dates: "2026"
+    bullets:
+      - text: "Built a tool that extracts skills from a job posting, scores tagged experience against them, and renders a one-page tailored resume plus a gap report"
+        tags: [python, programming, testing, git]
+        priority: 1
+  - title: "Home Security Lab"
+    meta: "Ubuntu Server  •  Nessus  •  Wazuh (in progress)"
+    dates: "2026 – Present"
+    bullets:
+      - text: "Deployed Linux virtual machines, ran vulnerability scans with Nessus, and triaged findings by severity; building a Wazuh SIEM for log monitoring"
+        tags: [linux, vulnerability-management, siem]
+        priority: 2
+
+education:
+  degree: "B.S. Computer Science, Information Security Concentration"
+  school: Southern New Hampshire University
+  dates: "Expected May 2027"
+  details: "GPA 3.79  •  President's List & Honor Roll  •  NSLS Member"
+  coursework:
+    - {name: "Software Security", tags: [vulnerability-management, programming]}
+    - {name: "Data Structures & Algorithms", tags: [programming]}
+    - {name: "Operating Platforms", tags: [linux, windows]}
+    - {name: "Software Development Lifecycle", tags: [programming, testing]}
+    - {name: "Intro to Structured Database Environments", tags: [sql]}
+    - {name: "Computer Networking", tags: [network-security]}
+    - {name: "Computer Systems Security", tags: [network-security, risk]}
+    - {name: "Cybersecurity Foundations", tags: [risk]}
+    - {name: "Programming Languages", tags: [programming, python]}
+    - {name: "System Analysis & Design", tags: [programming]}
+    - {name: "Discrete Mathematics", tags: [programming]}
