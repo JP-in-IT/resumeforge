@@ -20,12 +20,12 @@ tracks:
       Security+ certified analyst candidate with 10+ years in shift-based security operations: monitoring,
       triaging incidents, following escalation procedures, and writing clear incident reports for clients
       and law enforcement. Built a Python detection tool that analyzes server logs and maps findings to
-      MITRE ATT&CK. Completing a B.S. in Computer Science (Information Security, 3.79 GPA) and studying for CySA+.
+      MITRE ATT&CK. Completing a B.S. in Computer Science (Information Security, 3.80 GPA) and studying for CySA+.
     section_order: [skills, projects, experience, education]
   swe:
     headline: "Software Engineering  |  Python  |  Secure Development"
     summary: >-
-      Computer Science senior (Information Security concentration, 3.79 GPA, May 2027) who builds tested,
+      Computer Science senior (Information Security concentration, 3.80 GPA, May 2027) who builds tested,
       security-minded software in Python, C++, and Java. Brings 10+ years of professional reliability,
       clear documentation, and procedure-driven work from a career in security operations.
     section_order: [skills, projects, education, experience]
@@ -35,7 +35,7 @@ tracks:
       Dependable operations professional with 10+ years protecting critical, high-value facilities on day,
       night, weekend, and holiday shifts. Experienced in walkthroughs, alarm response, following procedures
       exactly, holding vendors to service requirements, and keeping detailed records. Computer Science
-      student (3.79 GPA) and CompTIA Security+ holder who learns technical systems quickly.
+      student (3.80 GPA) and CompTIA Security+ holder who learns technical systems quickly.
     section_order: [skills, experience, projects, education]
   security-management:
     headline: "Security & Loss Prevention Leadership  |  Emergency Response  |  Investigations"
@@ -48,7 +48,7 @@ tracks:
   grc:
     headline: "Cybersecurity  |  Risk & Compliance  |  Investigations"
     summary: >-
-      Computer Science student (Information Security concentration, 3.79 GPA) with 10+ years in security
+      Computer Science student (Information Security concentration, 3.80 GPA) with 10+ years in security
       operations, compliance-driven site protection, and licensed investigations. Experienced in assessing
       risk, enforcing access controls, writing policy and SOPs, and documenting incidents for clients,
       management, and federal programs. CompTIA Security+ certified.
@@ -74,8 +74,8 @@ skill_lines:
     text: "Python, SQL, Linux (Ubuntu), Nessus vulnerability scanning, SIEM concepts (Wazuh lab), regex, Git/GitHub, GitHub Actions"
     tags: [python, sql, linux, vulnerability-management, siem, git]
   - label: Programming
-    text: "Python, C++, Java, SQL, object-oriented design, data structures, unit testing, UML and system design"
-    tags: [programming, python, testing, sql]
+    text: "Java, Python, C++, SQL, Spring Boot, Maven, REST APIs, object-oriented design, data structures, unit testing, UML and system design"
+    tags: [programming, java, python, testing, sql, secure-coding]
   - label: Facility Operations
     text: "Site inspections and walkthroughs, alarm monitoring and response, emergency procedures, shift handoffs, Microsoft Office"
     tags: [inspections, physical-security, emergency, shift-work, microsoft-office]
@@ -168,6 +168,23 @@ projects:
       - text: "Built a tool that extracts skills from a job posting, scores tagged experience against them, and renders a one-page tailored resume plus a gap report"
         tags: [python, programming, testing, git]
         priority: 1
+  - title: "Secure Checksum REST API"
+    meta: "Java, Spring Boot, Maven  •  SNHU coursework"
+    dates: "2026"
+    bullets:
+      - text: "Extended a Spring Boot REST service with a /hash endpoint that computes a SHA-256 checksum using Java's MessageDigest and returns it over HTTPS"
+        tags: [java, programming, secure-coding]
+        priority: 1
+      - text: "Generated and exported a self-signed X.509 certificate (2048-bit RSA) with Java keytool, and ran OWASP Dependency-Check to flag vulnerable third-party libraries"
+        tags: [java, secure-coding, vulnerability-management]
+        priority: 1
+  - title: "eBid Binary Search Tree"
+    meta: "C++  •  SNHU coursework"
+    dates: "2026"
+    bullets:
+      - text: "Implemented a binary search tree holding 12,023 auction bids from CSV, with recursive insert, search, and remove (including the two-child case via in-order successor), three traversals, and a recursive destructor that frees every node"
+        tags: [programming]
+        priority: 2
   - title: "Home Security Lab"
     meta: "Ubuntu Server  •  Nessus  •  Wazuh (in progress)"
     dates: "2026 – Present"
@@ -180,7 +197,7 @@ education:
   degree: "B.S. Computer Science, Information Security Concentration"
   school: Southern New Hampshire University
   dates: "Expected May 2027"
-  details: "GPA 3.79  •  President's List & Honor Roll  •  NSLS Member"
+  details: "GPA 3.80  •  President's List & Honor Roll  •  NSLS Member"
   coursework:
     - {name: "Software Security", tags: [vulnerability-management, programming]}
     - {name: "Data Structures & Algorithms", tags: [programming]}
