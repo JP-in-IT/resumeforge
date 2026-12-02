@@ -31,6 +31,8 @@ skills:
   python:         ["python", "scripting", "scripts", "automation"]
   linux:          ["linux", "ubuntu", "bash", "command line", "unix"]
   windows:        ["windows", "active directory", "microsoft 365", "office 365"]
+  java:           ["java", "spring", "spring boot", "maven", "jvm", "rest api", "rest apis"]
+  secure-coding:  ["secure coding", "secure development", "application security", "appsec", "owasp", "input validation", "devsecops"]
   git:            ["git", "github", "version control", "ci/cd", "github actions"]
   testing:        ["unit test", "unit tests", "testing", "test automation", "qa"]
   programming:    ["c++", "java", "object-oriented", "oop", "data structures", "algorithms", "software development", "programming"]

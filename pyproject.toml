@@ -7,7 +7,7 @@ name = "resumeforge"
 version = "0.1.0"
 description = "Tailor a one-page resume to a job posting from a tagged, truthful profile."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Jonathan Pineset" }]
 dependencies = ["python-docx>=1.1", "PyYAML>=6.0"]
