@@ -77,7 +77,7 @@ profile.yaml ──► data.load_profile ─────┤
 python3 -m unittest discover -s tests -v
 ```
 
-20 tests cover keyword matching and word boundaries, required/preferred detection, track and bullet selection, profile validation, the CLI, and two **honesty tests** that prove nothing from a posting is ever written onto the resume. GitHub Actions runs them on Python 3.9–3.13.
+20 tests cover keyword matching and word boundaries, required/preferred detection, track and bullet selection, profile validation, the CLI, and two **honesty tests** that prove nothing from a posting is ever written onto the resume. GitHub Actions runs them on Python 3.10–3.13.
 
 ## Keeping contact details private
 
@@ -89,7 +89,7 @@ If `analyze` misses a skill, the posting is using a phrase the vocabulary doesn'
 
 ## Requirements
 
-Python 3.9+, `python-docx`, `PyYAML`. Optional: `pypdf` (page counting) and LibreOffice (PDF export). Without LibreOffice, open the `.docx` and export to PDF.
+Python 3.10+, `python-docx`, `PyYAML`. Optional: `pypdf` (page counting) and LibreOffice (PDF export). Without LibreOffice, open the `.docx` and export to PDF.
 
 ## License
 
