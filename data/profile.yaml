@@ -175,8 +175,8 @@ projects:
       - text: "Extended a Spring Boot REST service with a /hash endpoint that computes a SHA-256 checksum using Java's MessageDigest and returns it over HTTPS"
         tags: [java, programming, secure-coding]
         priority: 1
-      - text: "Generated and exported a self-signed X.509 certificate (2048-bit RSA) with Java keytool, and ran OWASP Dependency-Check to flag vulnerable third-party libraries"
-        tags: [java, secure-coding, vulnerability-management]
+      - text: "Generated and exported a self-signed X.509 certificate (2048-bit RSA) with Java keytool for the service's HTTPS setup"
+        tags: [java, secure-coding]
         priority: 1
   - title: "eBid Binary Search Tree"
     meta: "C++  •  SNHU coursework"
